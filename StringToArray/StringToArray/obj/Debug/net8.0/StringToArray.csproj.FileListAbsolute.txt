@@ -1,0 +1,14 @@
+D:\Project\DSA\StringToArray\StringToArray\bin\Debug\net8.0\StringToArray.exe
+D:\Project\DSA\StringToArray\StringToArray\bin\Debug\net8.0\StringToArray.deps.json
+D:\Project\DSA\StringToArray\StringToArray\bin\Debug\net8.0\StringToArray.runtimeconfig.json
+D:\Project\DSA\StringToArray\StringToArray\bin\Debug\net8.0\StringToArray.dll
+D:\Project\DSA\StringToArray\StringToArray\bin\Debug\net8.0\StringToArray.pdb
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\StringToArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\StringToArray.AssemblyInfoInputs.cache
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\StringToArray.AssemblyInfo.cs
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\StringToArray.csproj.CoreCompileInputs.cache
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\StringToArray.dll
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\refint\StringToArray.dll
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\StringToArray.pdb
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\StringToArray.genruntimeconfig.cache
+D:\Project\DSA\StringToArray\StringToArray\obj\Debug\net8.0\ref\StringToArray.dll
